@@ -1,15 +1,48 @@
-Medtronic/node_modules/
-Medtronic/.venv/
-Medtronic/dist/
-Medtronic/public/user-bg/
-Medtronic/public/user-kb-files/
-Medtronic/.env
-Medtronic/.cache/
-Medtronic/.vscode/
-Medtronic/.vite/
-*.mp4
-*.log
-*.tmp
+# OS
 .DS_Store
-**/*.pyc
+Thumbs.db
+
+# Node
+node_modules/
+Medtronic/node_modules/
+Medtronic/dist/
+Medtronic/build/
+
+# Python/venv
+.venv/
+Medtronic/.venv/
+__pycache__/
+
+# IDE
+.vscode/
+Medtronic/.vscode/
+.idea/
+
+# Logs & coverage
+*.log
+logs/
+coverage/
 Medtronic/test-results/
+
+# Env & secrets
+.env
+Medtronic/server/config.json
+
+# User uploads
+Medtronic/public/user-bg/
+
+# Media assets (do not upload large binaries)
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.webm
+*.mkv
+*.mov
+Medtronic/public/**/*.mp3
+Medtronic/public/**/*.wav
+Medtronic/public/**/*.m4a
+Medtronic/public/**/*.mp4
+Medtronic/public/**/*.webm
+Medtronic/public/**/*.mkv
+Medtronic/public/**/*.mov
