@@ -1,0 +1,14 @@
+Medtronic/node_modules/
+Medtronic/.venv/
+Medtronic/dist/
+Medtronic/public/user-bg/
+Medtronic/public/user-kb-files/
+Medtronic/.env
+Medtronic/.cache/
+Medtronic/.vscode/
+Medtronic/.vite/
+*.log
+*.tmp
+.DS_Store
+**/*.pyc
+Medtronic/test-results/
